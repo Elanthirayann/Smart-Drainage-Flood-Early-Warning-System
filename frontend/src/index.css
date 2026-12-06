@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at 15% 10%, rgba(14, 165, 233, 0.12), transparent 38%),
+    radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.08), transparent 35%),
+    #050a14;
+  min-height: 100vh;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.55);
+}
+
+/* Leaflet dark theme overrides */
+.leaflet-container {
+  background: #070d1a !important;
+  font-family: inherit;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: rgba(11, 19, 36, 0.95) !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  backdrop-filter: blur(12px);
+}
+
+/* Pulsing priority beacon */
+@keyframes beaconPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2.3);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.3);
+    opacity: 0;
+  }
+}
+
+.priority-beacon {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ef4444;
+  border: 2px solid #fecaca;
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.9);
+}
+
+.priority-beacon::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 2px solid #ef4444;
+  animation: beaconPulse 1.6s infinite ease-out;
+}
+
+/* AI Scan laser animation */
+@keyframes scanLaser {
+  0% {
+    top: 0%;
+  }
+  50% {
+    top: 94%;
+  }
+  100% {
+    top: 0%;
+  }
+}
+
+.scan-laser {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #22d3ee, #34d399, #22d3ee, transparent);
+  box-shadow: 0 0 16px #22d3ee, 0 0 32px rgba(34, 211, 238, 0.6);
+  animation: scanLaser 1.4s ease-in-out infinite;
+}

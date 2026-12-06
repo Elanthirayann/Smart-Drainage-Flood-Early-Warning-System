@@ -1,0 +1,85 @@
+{
+  "best_model": "XGBoost",
+  "dataset_rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "models": {
+    "Random Forest": {
+      "accuracy": 0.8633,
+      "f1_macro": 0.8663,
+      "confusion_matrix": [
+        [
+          148,
+          0,
+          20
+        ],
+        [
+          1,
+          193,
+          22
+        ],
+        [
+          12,
+          27,
+          177
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.8783,
+      "f1_macro": 0.881,
+      "confusion_matrix": [
+        [
+          148,
+          0,
+          20
+        ],
+        [
+          1,
+          195,
+          20
+        ],
+        [
+          9,
+          23,
+          184
+        ]
+      ]
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "rain_72h_mm",
+      "importance": 0.2766
+    },
+    {
+      "feature": "rain_24h_mm",
+      "importance": 0.1929
+    },
+    {
+      "feature": "elevation_m",
+      "importance": 0.1503
+    },
+    {
+      "feature": "dist_water_km",
+      "importance": 0.1148
+    },
+    {
+      "feature": "past_floods",
+      "importance": 0.0983
+    },
+    {
+      "feature": "drain_density",
+      "importance": 0.0878
+    },
+    {
+      "feature": "imperv_pct",
+      "importance": 0.0792
+    }
+  ]
+}

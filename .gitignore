@@ -1,0 +1,19 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# Runtime SQLite DB & user-uploaded images
+data/drainage.db
+data/uploads/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+config.bat
+node_modules

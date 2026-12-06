@@ -1,0 +1,47 @@
+{
+  "architecture": "MobileNetV2 (ImageNet Transfer Learning)",
+  "total_images": 270,
+  "train_images": 216,
+  "val_images": 54,
+  "epochs": 8,
+  "accuracy": 1.0,
+  "classes": [
+    "Blocked / Overflowing",
+    "Clean",
+    "Partially Blocked"
+  ],
+  "confusion_matrix": [
+    [
+      21,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      18
+    ]
+  ],
+  "per_class": {
+    "Blocked / Overflowing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Clean": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Partially Blocked": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}
