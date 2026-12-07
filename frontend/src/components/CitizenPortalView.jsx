@@ -207,7 +207,7 @@ export default function CitizenPortalView({ wards = [], onComplaintCreated }) {
           </div>
           <div className="h-44 rounded-xl overflow-hidden border border-slate-800">
             <MapContainer center={[coords.lat, coords.lon]} zoom={13} className="h-full w-full">
-              <TileLayer url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png" />
+              <TileLayer url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" />
               <LocationPicker position={coords} onChange={setCoords} />
             </MapContainer>
           </div>
